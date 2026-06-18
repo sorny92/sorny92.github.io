@@ -1,54 +1,48 @@
----
-layout: default
-make-smaller-titles: true
----
+<html>
+<head>
+    <title>Esteve Soria page</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
 
+<body>
+<h1>Esteve Soria. You may hire me.</h1>
 
-<div class="container-fluid index">
-    <div class="row">
-
-        <div class="col-md-12 main content-panel">
-
-            <div class="gravatar">
-                <img src="{{ site.title_image }}" class="img-circle about-image" height="150" width="150" alt="{{ site.title }}" />
-            </div>
-
-            <h1 class="header author-header" itemprop="headline">{{ site.title }}</h1>
-
-            <div class="author-text">
-                <p>Electronic engineer specialized in embedded devices. With experience applying machine learning
-                in embedded devices. </p>
-                <p>Interested in developing the technologies that are going to save lives and have an impact in our society.
-                    Results oriented, fast learner and with experience in the corporate world also with experience working in international environments.</p>
-                <p>Find my resume in <a href="Esteve_Soria_Resume.pdf">here.</a></p>
-                <p><i>"Optimized code is important, but readable and maintainable most of the time is enough.”</i></p>
-            </div>
-
-            {% include social_links.html %}
-          </div>
-          <div class="col-md-12 main content-panel">
-
-            <div class="articles">
-
-              <h2>I write about stuff...</h2>
-
-              <ul>
-                  {% for post in site.posts limit: site.post_limit %}
-
-                      <li>
-                          <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-                          <small class="hidden-xs">{{ post.date | date: "%B %-d, %Y" }}</small>
-                      </li>
-
-                  {% endfor %}
-                  <li>
-                      <small><i><a href="{{ site.baseurl }}/posts/">more...</a></i></small>
-                  </li>
-              </ul>
-
-            </div>
-
-        </div>
-
-    </div>
+<h2>Who you might hire?</h2>
+<div>
+    <p> Senior AI/ML Engineer with 8+ years of experience building and deploying production computer vision
+        and NLP systems. </p>
+    <p> Before vibe coding was a thing, I have a proven track record across the full ML lifecycle — from research and model training
+        to scalable cloud deployment and MLops. </p>
+    <p> I've got industry experience across biotech, ADAS, retail analytics and
+        interior design. </p>
+    <p> Comfortable leading AI efforts in fast-moving startups through to acquisition-stage scale-
+        ups. </p>
+    <p> My background is in embedded systems, real-time computing and electronics engineering with a layer on top in Artificial intelligence with a focus in planning and reasoning. </p>
+    <h3>Find my resume <a href="Esteve_Soria_Resume.pdf">here.</a></h3>
 </div>
+<h2>A quote from the possible hire?</h2>
+<div>
+    <p><i>"Optimized code is important, but readable and maintainable most of the time is enough." - Myself (at some
+        point of my life)</i></p>
+</div>
+<h2>Other relevant information?</h2>
+<div>
+
+    <p>
+
+        I write personal projects and other stuff <a href="https://sorny92.github.io/info/">here</a>.
+
+    </p>
+</div>
+<h2>Does he research?</h2>
+<div>
+    <p>
+        I've published ONE paper. Ain't much, but honest work:
+        <a href="https://doi.org/10.1080/01431161.2025.2561125">https://doi.org/10.1080/01431161.2025.2561125</a>
+    </p>
+
+
+</div>
+
+</body>
+
