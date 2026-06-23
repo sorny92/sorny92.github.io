@@ -63,8 +63,8 @@ Background in embedded systems, real-time computing and electronics engineering 
 
 - Led AI technology development across several products through to a $100M Series C acquisition.
 - Deployed a highly scalable deep learning platform for cloud video processing using AWS ECS.
-- Implemented emotion recognition pipeline in C++ and TensorFlow.
-- Developed multi-platform automated release pipeline for Windows, Linux (CPU/GPU) and Jetson.
+- Implemented emotion and demographics recognition pipeline in C++ and TensorFlow for real-time execution.
+- Developed multi-platform automated release pipeline for Windows, Linux (CPU/GPU) and Nvidia Jetson platforms.
 - Migrated core library from C++98 to C++14.
 
 ### Computer Vision Developer
