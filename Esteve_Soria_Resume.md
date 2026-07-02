@@ -48,14 +48,14 @@ Background in embedded systems, real-time computing and electronics engineering 
 
 - Prototyped real-time imaging acquisition systems for high-force environments using FFmpeg, GStreamer, OpenCV, mbedOS, C++ and Python, including electronics design.
 - Developed data acquisition system for a new generation microscope using C++17/20.
-- Built onnxruntime-based imaging inference libraries focused on ease of use, performance and accuracy.
+- Built onnxruntime-based imaging inference libraries focused on performance and accuracy.
 - Maintained and extended conan recipes for the build system.
 - Implemented imaging acquisition algorithms using OpenCV and TensorFlow.
 
 ### AI Lead
 **Uniphore** (acquired Emotion Research Lab) | Remote, Netherlands | Jan 2021 – Jul 2021
 
-- Led incorporation of Emotion Research Lab computer vision technology into Uniphore during acquisition.
+- Led incorporation of Emotion Research Lab CV pipelines into Uniphore during acquisition.
 - Deployed a highly scalable deep learning platform for real-time video processing.
 
 ### AI Developer
@@ -70,7 +70,7 @@ Background in embedded systems, real-time computing and electronics engineering 
 ### Computer Vision Developer
 **CISCO / Pi School** | Rome, Italy | Oct 2018 – Dec 2018
 
-- Researched real-time monocular depth estimation solutions using GANs and VAEs as proofs of concept.
+- Researched real-time monocular depth estimation solutions using GANs and VAEs.
 - Collaboration program between Pi School and Cisco.
 
 ### Computer Vision Developer
@@ -79,7 +79,6 @@ Background in embedded systems, real-time computing and electronics engineering 
 - Developed and fine-tuned object detection pipelines for embedded deployment using Caffe and TensorFlow.
 - R&D on fast inference pipelines using Intel Movidius and TensorRT.
 - Built a real-time vehicle and pedestrian counting and tracking system (Jetson Board, C++14).
-- Created a semi-automated testing suite for deep learning models to accelerate experimentation cycles.
 
 ### Junior Consultant
 **Capgemini** | Valencia, Spain | Feb 2016 – Feb 2017
@@ -119,4 +118,11 @@ Topics: Computer vision, deep learning, sensor fusion, localization, control sys
 **Universitat Politècnica de València** | Spain | 2010 – 2014\
 Erasmus semester at **České vysoké učení technické v Praze (CTU Prague)**.\
 Thesis (A grade): Cross-platform Qt application for the automatic control of a liquids tank.
+
+---
+
+## Others
+**Languages**: Spanish (Native), English (C2), Valencian/Catalan (B1+), Dutch (A1)  
+**3d modeling**: Parametric 3d modeling for 3D printing (Fusion 360, Onshape, Blender)  
+**Electronics design**: PCB board design with KiCAD
 
