@@ -31,8 +31,13 @@ Background in embedded systems, real-time computing and electronics engineering 
 
 ## WORK EXPERIENCE
 
+### AI Architect
+**SDG Group** | Valencia, Spain | Nov 2026 - Currently
+
+
+
 ### AI Lead
-**Stylib** | Valencia, Spain | Sept 2023 – Mar 2026
+**Stylib** | Valencia, Spain (Remote) | Sept 2023 – Mar 2026
 
 - Improved image search and recommendation system for surfacing architectural materials.
 - Scaled product discovery pipeline from 100 to 10,000 products/week.
@@ -93,8 +98,6 @@ Background in embedded systems, real-time computing and electronics engineering 
 
 ### Intern
 **TECHBASE** | Gdańsk, Poland | Sept 2014 – Mar 2015
-
-- Technical support for the sales team and presentations to potential customers.
 
 ---
 
