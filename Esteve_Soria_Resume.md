@@ -1,24 +1,6 @@
----
-geometry: "margin=1.5cm"
-mainfont: "DejaVu Sans"
-sansfont: "DejaVu Sans"
-fontsize: 10pt
-colorlinks: true
-linkcolor: "blue"
-header-includes:
-  - \usepackage{titlesec}
-  - \usepackage{xcolor}
-  - \definecolor{accentblue}{HTML}{2E5FA3}
-  - \titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
-  - \titlespacing{\section}{0pt}{10pt}{4pt}
-  - \titlespacing{\subsection}{0pt}{6pt}{2pt}
-  - \setlength{\parskip}{2pt}
-  - \pagenumbering{gobble}
----
 # ESTEVE SORIA FABIÁN
 #### [esofabian@gmail.com](mailto:esofabian@gmail.com)
 
----
 
 ## SUMMARY
 
@@ -34,7 +16,8 @@ Background in embedded systems, real-time computing and electronics engineering 
 ### AI Architect
 **SDG Group** | Valencia, Spain | Nov 2026 - Currently
 
-
+- Speech to text pipeline design for scalability.
+- Agentic platform foundations for agent orchestration.
 
 ### AI Lead
 **Stylib** | Valencia, Spain (Remote) | Sept 2023 – Mar 2026
@@ -98,6 +81,8 @@ Background in embedded systems, real-time computing and electronics engineering 
 
 ### Intern
 **TECHBASE** | Gdańsk, Poland | Sept 2014 – Mar 2015
+
+- Technical support for the sales team and presentations to potential customers.
 
 ---
 
